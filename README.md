@@ -1,2 +1,2 @@
 # Agentic_AI
-the agentic AI which uses langchain library 
+the agentic AI chatbot which uses langchain library 
